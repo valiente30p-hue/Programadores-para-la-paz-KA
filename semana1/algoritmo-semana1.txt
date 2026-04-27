@@ -1,0 +1,13 @@
+algoritmo: preparar un sándwich
+
+Reunir ingredientes: Pan, jamón, queso, lechuga, tomate y mayonesa.
+
+1. Lavar los vegetales: Limpiar la lechuga y el tomate con agua.
+
+2.Cortar el tomate: Hacer rodajas finas para que se acomoden bien en el pan.
+
+3.Untar el pan: Colocar mayonesa en las dos rebanadas de pan.
+
+4.Armar el sándwich: Poner primero el jamón, luego el queso, después la lechuga y las rodajas de tomate.
+
+5.Cerrar y servir: Tapar con la otra rebanada de pan, cortar a la mitad y servir.
